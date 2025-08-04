@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>information_document</title>
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  min-height: 100vh;
+}
+/* Sidebar Styles */
+nav {
+  width: 250px;
+  background-color: #1e1e2f;
+  color: #8df0e1;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 20px;
+}
+nav h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  border-bottom: 2px solid #090909;
+  padding-bottom: 10px;
+}
+nav a {
+  display: block;
+  color:pink;
+  text-decoration: none;
+  margin: 10px 0;
+  transition: color 0.2s ease-in-out;
+}
+nav a:hover {
+  color: #00bcd4;
+}
+/* Main Content Styles */
+main {
+  flex: 1;
+  padding: 40px;
+  background-color:plum;
+}
+main section {
+  margin-bottom: 50px;
+}
+main h2 {
+  color:black;
+  margin-bottom: 10px;
+}
+main p {
+  line-height: 1.6;
+  color: black;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+  nav {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  main {
+    padding: 20px;
+  }
+}
+    </style>
+</head>
+<body>
+
+
+    <nav>
+    <h2>Documentation Menu </h2>
+    <a href="#intro">Introduction</a>
+    <a href="#setup">Getting Started</a>
+    <a href="#syntax">html structure</a>
+    <a href="#examples">Code Examples</a>
+    <a href="#tips">Accessibility</a>
+  </nav>
+  <main>
+    <section id="intro">
+      <h2>Introduction</h2>
+      <p> information document provide all basic information about html(hyper text mark-up language).it cover all basic codes and working of those code.</p>
+    <section id="setup">
+      <h2>Getting Started</h2>
+      <p>Before you begin, ensure you have a basic text editor and a modern web browser installed. Familiarity with HTML and CSS is helpful for following along.while starting from basic  we should always start in notepad.</p>
+    </section>
+    <section id="syntax">
+      <h2>html structure</h2>
+      <p>(<>)open and close angular brackets are used to show the element.</p>
+      <p>Boilerplate:
+Start with a basic HTML structure including (!DOCTYPE html, html, head, and body)</p>
+<p>semantic Elements:<br>
+Use appropriate HTML5 semantic elements to structure your content logically.<br>
+*(header) is use for titles and navigation.<br>
+*(nav) is use for navigation links.<br>
+*(main) is use for the main content of the document.<br>
+*(section) is use to group related content.<br>
+*(article) is use for independent, self-contained content (like individual documentation topics).<br>
+*(h1 to h6)for headings to create a hierarchy of information.<br>
+*(p)for paragraphs of text.<br>
+*(ul,ol,li)for lists (e.g., steps, features).<br>
+*(code and pre) for displaying code snippets.<br>
+*(table) for tabular data.</p>
+    </section>
+    <section id="examples">
+      <h2>Code Examples</h2>
+      <p>Here's a simple HTML example:</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+  &lt;title&gt;Documentation&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello Mahima Bhardwaj&lt;/h1&gt;
+    &lt;h2&gt;Hello shivi shukla&lt;/h2&gt;
+    &lt;h3&gt;Hello Mahima Bhardwaj&lt;/h3&gt;
+    &lt;h4&gt;Hello Mahima Bhardwaj&lt;/h4&gt;
+    &lt;h5&gt;Hello Mahima Bhardwaj&lt;/h5&gt;
+    &lt;h6&gt;Hello Mahima Bhardwaj&lt;/h6&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+    <section id="tips">
+      <h2>Accessibility:</h2>
+      <p>Use attributes like alt for images and provide clear, descriptive text for links to enhance accessibility.</p>
+    </section>
+  </main>
+    
+</body>
+</html>
